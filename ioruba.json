@@ -1,12 +1,12 @@
 {
-  "version": "1.10.6",
+  "version": "1.11.0",
   "description": "Tactile audio mixer for Arduino-based control surfaces",
   "homepage": "https://github.com/bernardopg/ioruba",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/bernardopg/ioruba/releases/download/v1.10.6/Ioruba_1.10.6_x64-setup.exe",
-      "hash": "1fa1873cc0dba5de71d2c3419b4fd616d276f7c9ee7a41af120e415573b1d3c0"
+      "url": "https://github.com/bernardopg/ioruba/releases/download/v1.11.0/Ioruba_1.11.0_x64-setup.exe",
+      "hash": "40af6856e58c5fb82f4daba95b297f95d456af4d0d1e6b8eb21fc699a6677b44"
     }
   },
   "installer": {
